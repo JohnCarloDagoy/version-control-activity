@@ -1,1 +1,2 @@
 "John Carlo Dagoy" 
+"computer science student" 
